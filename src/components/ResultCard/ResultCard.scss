@@ -1,0 +1,67 @@
+@use "./../../styles/main.scss" as *;
+
+.results {
+  background: $gradient-2;
+  @include flex($gap: var(--space-md));
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-l);
+  border-end-end-radius: var(--card-corner);
+  border-end-start-radius: var(--card-corner);
+
+  @include breakpoint("mobile") {
+    @include flex($gap: var(--space-md));
+    border-end-end-radius: 0;
+    border-start-start-radius: var(--card-corner);
+  }
+
+  &-head {
+    h2 {
+      color: $navy-light;
+      @include text-preset(4, 700);
+      text-align: center;
+    }
+  }
+
+  &-body {
+    display: grid;
+    place-items: center;
+
+    .circle {
+      border-radius: 50%;
+      padding: var(--space-md) var(--space-l);
+      background: $gradient-1;
+      text-align: center;
+
+      h2 {
+        @include text-preset(1, 700, 1);
+        color: $white;
+      }
+      p {
+        color: $navy-medium;
+        @include text-preset(6, 500);
+        @include breakpoint("mobile") {
+          @include text-preset(5, 500);
+        }
+      }
+    }
+  }
+
+  &-footer {
+    text-align: center;
+    color: $white;
+    h2 {
+      @include text-preset(4, 500);
+      @include breakpoint("mobile") {
+        @include text-preset(3, 500);
+      }
+    }
+    p {
+      @include text-preset(6, 400);
+      padding-block-start: var(--space-s);
+      @include breakpoint("mobile") {
+        @include text-preset(5, 400);
+      }
+    }
+  }
+}

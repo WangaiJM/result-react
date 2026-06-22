@@ -1,0 +1,15 @@
+@use "../styles/main" as *;
+
+.card {
+  @include flex;
+  background-color: $white;
+
+  & > * {
+    flex: 1;
+  }
+
+  @include breakpoint("mobile") {
+    @include flex(row);
+    border-radius: var(--card-corner);
+  }
+}

@@ -1,0 +1,64 @@
+@use "./../../styles/main.scss" as *;
+
+.scores {
+  padding: var(--space-md);
+  @include flex;
+  justify-content: space-between;
+
+  @include breakpoint("mobile") {
+    padding: var(--space-l);
+  }
+
+  #Reaction {
+    background-color: $red-light;
+    h2 {
+      color: $red-dark;
+    }
+  }
+  #Memory {
+    background-color: $yellow-light;
+    h2 {
+      color: $yellow-dark;
+    }
+  }
+  #Verbal {
+    background-color: $green-light;
+    h2 {
+      color: $green-dark;
+    }
+  }
+  #Visual {
+    background-color: $blue-light;
+    h2 {
+      color: $blue-dark;
+    }
+  }
+
+  #score-title {
+    @include text-preset(4, 800);
+    color: $navy-dark;
+  }
+
+  &-card {
+    @include flex(row);
+    justify-content: space-between;
+    padding: var(--space-s);
+    border-radius: var(--space-s);
+  }
+  &-title {
+    @include flex(row);
+    h2 {
+      @include text-preset(5, 500);
+    }
+  }
+  &-num {
+    p {
+      color: $navy-dark;
+      @include text-preset(5, 500);
+
+      span {
+        color: $navy-medium;
+      }
+    }
+  }
+}
