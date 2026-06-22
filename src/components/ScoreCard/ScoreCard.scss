@@ -34,6 +34,23 @@
     }
   }
 
+  a {
+    border-radius: var(--button-corner);
+    padding-block: var(--space-s);
+    color: $white;
+    background: $navy-dark;
+    text-align: center;
+    text-decoration: none;
+    @include text-preset(4, 500);
+    cursor: pointer;
+
+    &:hover,
+    &:active,
+    &:focus {
+      background: $gradient-1;
+    }
+  }
+
   #score-title {
     @include text-preset(4, 800);
     color: $navy-dark;

@@ -18,6 +18,8 @@ const ScoreCard = ({ data }) => {
           </div>
         </div>
       ))}
+
+      <a href="#!">Continue</a>
     </section>
   );
 };
